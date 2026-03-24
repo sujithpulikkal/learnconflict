@@ -1,2 +1,3 @@
-this is the first line adding few more lines
-this is in the featurebranchb.this line is nely added to featureb  that is the conflictg
+Line 1: Hello from Feature A
+Line 2: This is Sujith working on Feature A
+Line 3: End of file
