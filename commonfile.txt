@@ -1,2 +1,2 @@
 this is the first line adding few more lines
-this is in the featurebranchb that is the conflict
+this is in the featurebranchb.this line is nely added to featureb  that is the conflictg
